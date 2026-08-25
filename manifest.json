@@ -1,0 +1,11 @@
+{
+  "name": "Vertex Ops",
+  "short_name": "Vertex Ops",
+  "description": "Painel interno Vertex Ops",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F6F8",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait-primary",
+  "icons": []
+}
